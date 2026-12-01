@@ -16,8 +16,10 @@ jobs:
         with:
           python-version: "3.14"
       - name: Install dependencies
-        run: uv pip install --system -r requirements_test.txt
+        run: |
+          uv venv
+          uv pip install -r requirements_test.txt
       - name: Check types
-        run: mypy
+        run: .venv/bin/mypy
       - name: Run tests
-        run: pytest
+        run: .venv/bin/pytest
