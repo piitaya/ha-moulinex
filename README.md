@@ -59,9 +59,8 @@ Each appliance provides the following sensors:
 - **Program**: The program that is selected or running, such as **High pressure** or **Browning**. It is unknown when no program is selected.
 - **Progress**: The progress of the preheating and of the pressure release, as a percentage. It is unknown during the rest of the program.
 - **Mode**: How the cooking was started: by hand, from a program, from a recipe, or from an ingredient.
-- **Cooking started**: When the current phase started, such as the preheating or the cooking itself.
-- **Estimated end**: When the countdown of the program ends. It is unknown for programs without a duration.
-- **Target temperature**: The temperature set for the program, when it has one.
+- **Cooking start**: When the current phase started, such as the preheating or the cooking itself.
+- **Cooking end**: When the countdown of the program ends. It is unknown for programs without a duration.
 - **Recipe**: The title of the recipe or of the ingredient being cooked.
 - **Recipe step**: The number of the current step of the recipe.
 

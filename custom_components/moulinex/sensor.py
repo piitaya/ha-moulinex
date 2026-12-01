@@ -12,7 +12,7 @@ from homeassistant.components.sensor import (
     SensorEntity,
     SensorEntityDescription,
 )
-from homeassistant.const import PERCENTAGE, UnitOfTemperature
+from homeassistant.const import PERCENTAGE
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.typing import StateType
@@ -78,13 +78,6 @@ SENSORS: tuple[MoulinexSensorEntityDescription, ...] = (
         translation_key="end_time",
         device_class=SensorDeviceClass.TIMESTAMP,
         value_fn=lambda _, status: _end_time(status),
-    ),
-    MoulinexSensorEntityDescription(
-        key="target_temperature",
-        translation_key="target_temperature",
-        device_class=SensorDeviceClass.TEMPERATURE,
-        native_unit_of_measurement=UnitOfTemperature.CELSIUS,
-        value_fn=lambda _, status: status.temperature,
     ),
     MoulinexSensorEntityDescription(
         key="recipe",

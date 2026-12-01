@@ -54,7 +54,7 @@
   "entity": {
     "sensor": {
       "end_time": {
-        "name": "Fin estimée"
+        "name": "Fin de la cuisson"
       },
       "mode": {
         "name": "Mode",
@@ -66,7 +66,7 @@
         }
       },
       "operation_start": {
-        "name": "Début de cuisson"
+        "name": "Début de la cuisson"
       },
       "program": {
         "name": "Programme",
@@ -149,9 +149,6 @@
           "stopped": "Arrêté",
           "warming": "Préchauffage"
         }
-      },
-      "target_temperature": {
-        "name": "Température cible"
       }
     }
   },

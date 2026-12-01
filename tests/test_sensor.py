@@ -28,9 +28,8 @@ from .conftest import COOKEO_ID, load_shadow, load_status
 STATE_ENTITY_ID = "sensor.cookeo_touch_wifi"
 PROGRESS_ENTITY_ID = "sensor.cookeo_touch_wifi_progress"
 MODE_ENTITY_ID = "sensor.cookeo_touch_wifi_mode"
-OPERATION_START_ENTITY_ID = "sensor.cookeo_touch_wifi_cooking_started"
-END_TIME_ENTITY_ID = "sensor.cookeo_touch_wifi_estimated_end"
-TARGET_TEMPERATURE_ENTITY_ID = "sensor.cookeo_touch_wifi_target_temperature"
+OPERATION_START_ENTITY_ID = "sensor.cookeo_touch_wifi_cooking_start"
+END_TIME_ENTITY_ID = "sensor.cookeo_touch_wifi_cooking_end"
 RECIPE_ENTITY_ID = "sensor.cookeo_touch_wifi_recipe"
 RECIPE_STEP_ENTITY_ID = "sensor.cookeo_touch_wifi_recipe_step"
 
@@ -132,24 +131,6 @@ async def test_status_values(
     assert {
         entity_id: hass.states.get(entity_id).state for entity_id in expected
     } == expected
-
-
-async def test_target_temperature(
-    hass: HomeAssistant,
-    mock_moulinex_client: MagicMock,
-    mock_config_entry: MockConfigEntry,
-) -> None:
-    """The target temperature of the program is shown."""
-    await setup_integration(hass, mock_config_entry)
-    state = mock_moulinex_client.states[COOKEO_ID]
-
-    push_state(
-        mock_moulinex_client,
-        COOKEO_ID,
-        replace(state, status=replace(state.status, temperature=160)),
-    )
-
-    assert hass.states.get(TARGET_TEMPERATURE_ENTITY_ID).state == "160"
 
 
 async def test_unavailable_while_connection_is_lost(
