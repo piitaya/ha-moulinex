@@ -23,8 +23,6 @@ Cookeo models that only connect to the app over Bluetooth, such as the Cookeo Co
 
 ## Installation
 
-You need Home Assistant 2026.11 or newer.
-
 [![Open the repository in the Home Assistant Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=piitaya&repository=ha-moulinex&category=integration)
 
 1. Open the link above on a device that can reach your Home Assistant instance, and install **Moulinex** from the Marketplace.
