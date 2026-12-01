@@ -1,0 +1,30 @@
+{
+  "entity": {
+    "sensor": {
+      "end_time": {
+        "default": "mdi:clock-end"
+      },
+      "mode": {
+        "default": "mdi:cog-outline"
+      },
+      "operation_start": {
+        "default": "mdi:clock-start"
+      },
+      "program": {
+        "default": "mdi:book-open-variant"
+      },
+      "progress": {
+        "default": "mdi:progress-clock"
+      },
+      "recipe": {
+        "default": "mdi:silverware-variant"
+      },
+      "recipe_step": {
+        "default": "mdi:format-list-numbered"
+      },
+      "state": {
+        "default": "mdi:pot-steam"
+      }
+    }
+  }
+}

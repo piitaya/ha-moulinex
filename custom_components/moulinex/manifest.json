@@ -1,0 +1,17 @@
+{
+  "domain": "moulinex",
+  "name": "Moulinex",
+  "categories": ["appliances_cleaning.cooking"],
+  "codeowners": ["@piitaya"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "dhcp": [{ "hostname": "seb_product_*" }],
+  "documentation": "https://github.com/piitaya/ha-moulinex",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/piitaya/ha-moulinex/issues",
+  "loggers": ["aiomoulinex"],
+  "quality_scale": "platinum",
+  "requirements": ["aiomoulinex==0.1.4"],
+  "version": "0.1.0"
+}

@@ -1,0 +1,97 @@
+# serializer version: 1
+# name: test_diagnostics
+  dict({
+    'appliances': list([
+      dict({
+        'appliance': dict({
+          'catalog_id': 'APPLIANCE_1090',
+          'cmmf': '1510002402',
+          'domain': 'PRO_COO',
+          'model': 'Cookeo Touch Wifi',
+          'name': 'Cookeo Touch Wifi',
+          'thing_type': 'COO001',
+          'thing_uuid': '**REDACTED**',
+        }),
+        'state': dict({
+          'shadow': dict({
+            'connected': True,
+            'firmware': dict({
+              'ui_version': '5.0.54',
+              'update_priority': 'low',
+              'wifi_version': '3.6.3',
+            }),
+            'last_connection': 1795195804293,
+            'last_disconnection': 1795026275854,
+            'synchronizing': False,
+          }),
+          'status': dict({
+            'alert_description': None,
+            'duration': None,
+            'elapsed_time': None,
+            'error': None,
+            'event_date': '2026-11-20T17:41:35+00:00',
+            'notification': None,
+            'operation_start': '2026-11-20T17:41:35+00:00',
+            'program_key': 'PROGRAM_200143',
+            'progress': 6,
+            'raw_mode': 'manual',
+            'raw_state': 'warming',
+            'recipe': None,
+            'remaining_time': None,
+            'step': None,
+            'temperature': None,
+            'version': 6,
+          }),
+        }),
+      }),
+      dict({
+        'appliance': dict({
+          'catalog_id': 'APPLIANCE_1091',
+          'cmmf': '8000036990',
+          'domain': 'PRO_COM',
+          'model': 'i-Companion Touch / Touch Pro',
+          'name': 'i-Companion Touch XL',
+          'thing_type': 'COM001',
+          'thing_uuid': '**REDACTED**',
+        }),
+        'state': dict({
+          'shadow': dict({
+            'connected': True,
+            'firmware': dict({
+              'ui_version': '5.0.54',
+              'update_priority': 'low',
+              'wifi_version': '3.6.3',
+            }),
+            'last_connection': 1795195804293,
+            'last_disconnection': 1795026275854,
+            'synchronizing': False,
+          }),
+          'status': dict({
+            'alert_description': None,
+            'duration': None,
+            'elapsed_time': None,
+            'error': None,
+            'event_date': '2026-11-20T17:40:18+00:00',
+            'notification': None,
+            'operation_start': None,
+            'program_key': None,
+            'progress': None,
+            'raw_mode': None,
+            'raw_state': None,
+            'recipe': None,
+            'remaining_time': None,
+            'step': None,
+            'temperature': None,
+            'version': 1,
+          }),
+        }),
+      }),
+    ]),
+    'connected': True,
+    'entry_data': dict({
+      'email': '**REDACTED**',
+      'region': 'moulinex_fr',
+      'tokens': '**REDACTED**',
+    }),
+  })
+# ---

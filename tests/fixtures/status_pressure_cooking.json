@@ -1,0 +1,21 @@
+{
+  "mode": "manual",
+  "currentStatus": "cooking",
+  "currentOperation": {
+    "parameters": [
+      {
+        "value": "480",
+        "type": "DURATION"
+      }
+    ],
+    "program": {
+      "key": "PROGRAM_200067",
+      "name": "High Pressure Cooking"
+    }
+  },
+  "elapsedTime": 3,
+  "remainingTime": 477,
+  "eventDate": "2026-11-25T18:37:54.000+01",
+  "version": 31,
+  "operationStart": "2026-11-25T18:37:51.000+01"
+}

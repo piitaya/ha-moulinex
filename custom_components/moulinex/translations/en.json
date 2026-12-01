@@ -1,0 +1,176 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Account is already configured",
+      "already_in_progress": "This is already being configured. Finish the existing configuration before starting again.",
+      "unique_id_mismatch": "This is not the account that was set up. Log in with the same account."
+    },
+    "error": {
+      "account_locked": "Too many failed attempts. The account is locked for 15 minutes.",
+      "cannot_connect": "Failed to connect",
+      "email_not_verified": "The email address of this account is not confirmed yet. Open the link in the confirmation email, then try again.",
+      "invalid_auth": "The email or password is incorrect, or the account was not created in the selected country.",
+      "no_appliances": "No appliance is linked to this account here. Select the same country and language as in the app of your appliance.",
+      "password_reset_required": "A password reset is required for this account. Reset it in the app of your appliance, then try again.",
+      "unknown": "Unexpected error"
+    },
+    "step": {
+      "reauth_confirm": {
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        },
+        "data_description": {
+          "email": "The email address of the account you use in the app of your appliance.",
+          "password": "The password of that account. It is only used to log in and is not stored."
+        },
+        "description": "Home Assistant can no longer access your account. Log in again with the same account.",
+        "title": "Authentication expired for {name}"
+      },
+      "region": {
+        "data": {
+          "region": "Language"
+        },
+        "data_description": {
+          "region": "The language of the app of your appliance."
+        },
+        "description": "Accounts from your country are split by brand and language. Select the language of the app of your appliance."
+      },
+      "user": {
+        "data": {
+          "country": "Country",
+          "email": "Email",
+          "password": "Password"
+        },
+        "data_description": {
+          "country": "The country you selected when you created the account.",
+          "email": "The email address of the account you use in the app of your appliance.",
+          "password": "The password of that account. It is only used to log in and is not stored."
+        },
+        "description": "Log in with the account you use in the app of your appliance."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "end_time": {
+        "name": "Estimated end"
+      },
+      "mode": {
+        "name": "Mode",
+        "state": {
+          "ingredient_cooking": "Ingredient cooking",
+          "manual": "Manual",
+          "program": "Program",
+          "recipe": "Recipe"
+        }
+      },
+      "operation_start": {
+        "name": "Cooking started"
+      },
+      "program": {
+        "name": "Program",
+        "state": {
+          "actifry": "Actifry",
+          "air_fryer": "Manual air fryer",
+          "auto_clean": "Rinse",
+          "braised_vegetables": "Braised vegetables",
+          "bread": "Bread",
+          "bread_cooking": "Bread/Brioche",
+          "brioche": "Brioche",
+          "browned_dish": "Browned dish",
+          "browning": "Browning",
+          "browning_high": "High browning",
+          "browning_low": "Low browning",
+          "browning_medium": "Medium browning",
+          "cake": "Cake",
+          "cooking_high_pressure": "High pressure",
+          "cooking_low_pressure": "Low pressure",
+          "cooking_ultra_high_pressure": "Ultra high pressure cooking",
+          "dehydration": "Dehydration",
+          "dessert": "Dessert",
+          "dough_rising": "Dough rise",
+          "fry": "Fry",
+          "grill": "Grill",
+          "jam": "Jam",
+          "keep_warm": "Keep warm",
+          "manual": "Manual",
+          "manual_oven": "Manual oven",
+          "reheat": "Reheating",
+          "risotto": "Risotto",
+          "roast": "Roast/Bake",
+          "sauce": "Sauce",
+          "simmering": "Simmer",
+          "simmering_high": "High simmer",
+          "simmering_low": "Low simmer",
+          "simmering_medium": "Medium simmer",
+          "slow_cooking": "Soft cooking",
+          "slow_cooking_high": "High low-temperature cooking",
+          "slow_cooking_low": "Gentle low-temperature cooking",
+          "slow_cooking_medium": "Medium low-temperature cooking",
+          "soup_chunky": "Chunky soup",
+          "soup_smooth": "Smooth soup",
+          "sous_vide_eco": "Eco sous-vide",
+          "sous_vide_immersed": "Immersed sous-vide",
+          "steam_crisp": "Steam & Crisp",
+          "steam_gentle": "Gentle steam",
+          "steam_high": "Steam boost",
+          "steam_intense": "High steam",
+          "steam_low": "Gentle steam",
+          "steam_oven": "Steam oven",
+          "steam_p3": "Steam P3",
+          "steam_p4": "Steam P4",
+          "steam_p5": "Steam P5",
+          "stew": "Stew",
+          "timer": "Timer",
+          "yogurt": "Yogurt"
+        }
+      },
+      "progress": {
+        "name": "Progress"
+      },
+      "recipe": {
+        "name": "Recipe"
+      },
+      "recipe_step": {
+        "name": "Recipe step"
+      },
+      "state": {
+        "state": {
+          "alert": "Alert",
+          "cooking": "Cooking",
+          "delayed": "Delayed start",
+          "depressurization": "Depressurizing",
+          "done": "Done",
+          "idle": "Idle",
+          "keep_warm": "Keep warm",
+          "paused": "Paused",
+          "ready": "Ready",
+          "stopped": "Stopped",
+          "warming": "Preheating"
+        }
+      },
+      "target_temperature": {
+        "name": "Target temperature"
+      }
+    }
+  },
+  "exceptions": {
+    "authentication_failed": {
+      "message": "The account can no longer be accessed. Log in again."
+    },
+    "cannot_connect": {
+      "message": "Could not connect to the Moulinex cloud."
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "krups_de": "German (Krups)",
+        "moulinex_ch": "German (Moulinex)",
+        "moulinex_fr": "French",
+        "moulinex_it": "Italian"
+      }
+    }
+  }
+}
