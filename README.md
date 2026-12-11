@@ -28,6 +28,8 @@ Cookeo models that only connect to the app over Bluetooth, such as the Cookeo Co
 1. Open the link above on a device that can reach your Home Assistant instance, and install **Moulinex** from the Marketplace.
 2. Restart Home Assistant if it asks for it.
 
+If the link does not work for you, open the Marketplace in Home Assistant and search for **Moulinex**.
+
 ## Configuration
 
 Your appliance must be connected to Wi-Fi and added to your account in the mobile app of its brand. You need the email address and the password of that account.
